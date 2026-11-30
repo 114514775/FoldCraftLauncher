@@ -187,7 +187,7 @@ class VersionSetting : Cloneable {
             changed()
         }
 
-    var renderer: String = Renderer.ID_NGGL4ES
+    var renderer: String = "opengles3_mobileglues"
         set(value) {
             if (field == value) return
             field = value
