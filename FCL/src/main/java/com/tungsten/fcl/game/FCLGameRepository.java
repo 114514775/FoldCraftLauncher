@@ -517,7 +517,7 @@ public class FCLGameRepository extends DefaultGameRepository {
         if (auto) {
             available -= 384 * 1024 * 1024; // Reserve 384MiB memory for off-heap memory and HMCL itself
             if (available <= 0) {
-                return minimum;
+                return 1450;
             }
 
             final long threshold = 8L * 1024 * 1024 * 1024;
