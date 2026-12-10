@@ -146,7 +146,7 @@ public class MainUI extends FCLCommonUI implements View.OnClickListener {
     }
 
 
-    private void checkAnnouncement(@NonNull View v) {
+    private void checkAnnouncement() {
         try {
             String url = LocaleUtils.isChinese(getContext()) ? ANNOUNCEMENT_URL_CN : ANNOUNCEMENT_URL;
             Task.supplyAsync(() -> HttpRequest.HttpGetRequest.GET(url).getJson(Announcement.class))
