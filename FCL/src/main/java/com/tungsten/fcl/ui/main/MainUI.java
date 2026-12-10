@@ -94,7 +94,7 @@ public class MainUI extends FCLCommonUI implements View.OnClickListener {
         // 皮肤渲染随页面挂载/回收恢复与暂停（替代原 onStart/onStop 生命周期）
         getContentView().addOnAttachStateChangeListener(new View.OnAttachStateChangeListener() {
             @Override
-            public void onViewAttachedToWindow() {
+            public void onViewAttachedToWindow(@NonNull View v) {
                 if (skinViewer != null) {
                     if (!ThemeEngine.getInstance().getTheme().isCloseSkinModel()) {
                         skinViewer.setVisibility(View.VISIBLE);
